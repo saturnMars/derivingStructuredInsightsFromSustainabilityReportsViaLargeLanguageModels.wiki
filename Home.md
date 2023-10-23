@@ -1,0 +1,3 @@
+Welcome to the Deriving-Structured-Insights-from-Sustainability-Reports-via-Large-Language-Models wiki!
+
+[Glitter_or_Gold__Deriving_Structured_Insights_from_Sustainability_Reports_via_Large_Language_Models.pdf](https://github.com/saturnMars/Deriving-Structured-Insights-from-Sustainability-Reports-via-Large-Language-Models/files/13068406/Glitter_or_Gold__Deriving_Structured_Insights_from_Sustainability_Reports_via_Large_Language_Models.pdf)
